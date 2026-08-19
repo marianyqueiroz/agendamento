@@ -1,5 +1,4 @@
 # agendamento
-# Agendamento Web
 
 Projeto desenvolvido para demonstrar, de forma prática, como **HTML, CSS e JavaScript** trabalham juntos na construção de uma aplicação web.
 
